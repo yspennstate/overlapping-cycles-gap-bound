@@ -1,5 +1,7 @@
 # An upper bound for the single-card spectral gap of the overlapping-cycles shuffle
 
+Zenodo: [doi:10.5281/zenodo.24287618](https://doi.org/10.5281/zenodo.24287618) (all versions).
+
 Yitzchak Shmalo
 
 In the overlapping-cycles shuffle of a deck of n cards, the card at position n or the card at position n − k is
