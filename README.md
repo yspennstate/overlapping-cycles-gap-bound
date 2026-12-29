@@ -15,7 +15,7 @@ the bound is attained.
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf` – the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24287619)) – the paper.
 - `code/gap_check.py` – the program of Section 3 (Python 3 with NumPy).
 - `SHA256SUMS` – checksums of the files above.
 
